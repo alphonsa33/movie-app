@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App | OMDb API</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>🎬 Movie Search App</h1>
+    </nav>
+
+    <header>
+        <p class="subtitle">
+            Discover your favourite movies and build your personal watchlist.
+        </p>
+    </header>
+
+    <section class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search for a movie..."
+        >
+
+        <button id="searchBtn">Search</button>
+    </section>
+
+    <main>
+
+        <section>
+            <h2>🎥 Search Results</h2>
+            <div id="movies"></div>
+        </section>
+
+        <section>
+            <h2>⭐ My Favorite Movies</h2>
+            <div id="favorites"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS, JavaScript, Fetch API & OMDb API</p>
+        <p>© 2026 Movie Search App</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
